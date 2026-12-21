@@ -1,0 +1,14 @@
+{
+  "project_info": { "project_id": "key-hunt-test", "project_number": "000000000000" },
+  "client": [
+    {
+      "client_info": { "android_client_info": { "package_name": "com.example.keyhunttest" } },
+      "oauth_client": [
+        {
+          "client_type": 1,
+          "android_info": { "package_name": "com.example.keyhunttest", "certificate_hash": "a9c260e09ceb8b656b25c6cf75264ee321368f09" }
+        }
+      ]
+    }
+  ]
+}
